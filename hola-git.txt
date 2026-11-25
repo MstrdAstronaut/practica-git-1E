@@ -1,4 +1,7 @@
 Hola Git.
 
 Tengo 25 años.
-jcbewjcnirednckre
+
+Esta es información que solo existe en la rama "nueva-rama".
+
+Wow.
